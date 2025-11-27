@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Contact Form</title>
+</head>
+<body>
+
+  <h1>Stored Names</h1>
+  <ul id="names-list"></ul>
+
+  <h1>Contact / Task Form</h1>
+  <form id="contactForm">
+    <label>Name: <input type="text" name="name" id="name" required></label><br><br>
+    <label>Email: <input type="email" name="email" id="email" required></label><br><br>
+    <label>Message:<br>
+      <textarea name="message" id="message" rows="5" cols="40" required></textarea>
+    </label><br><br>
+    <button type="submit">Send</button>
+  </form>
+
+  <div id="result"></div>
+
+<script src="index.js"></script>  <!-- contains loadNames() -->
+<script src="main.js"></script>   <!-- your form submit script -->
+
+</body>
+</html>
